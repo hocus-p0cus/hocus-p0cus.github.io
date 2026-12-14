@@ -13,8 +13,8 @@ This is a static web app that displays Mythic+ dungeon run reports based on data
  - **Region**: EU | **Number of fetched runs**: 276470 | **Last Updated**: August 12, 2026
  - **Region**: NA | **Number of fetched runs**: 170677 | **Last Updated**: August 12, 2026
 ##### MN Season 2
- - **Region**: EU | **Number of fetched runs**: 140266 | **Last Updated**: December 13, 2026
- - **Region**: NA | **Number of fetched runs**: 66681 | **Last Updated**: December 13, 2026
+ - **Region**: EU | **Number of fetched runs**: 141223 | **Last Updated**: December 14, 2026
+ - **Region**: NA | **Number of fetched runs**: 67328 | **Last Updated**: December 14, 2026
 
 ### 🔍 Features
  - Displays highest and second-highest key levels per dungeon for a specific character
